@@ -37,6 +37,7 @@ Conformational-B-Cell-Epitope-Benchmark/
 │   └── Fig_4.ipynb
 │
 ├── README.md
+├── requirements.txt
 ```
 
 ## Data description
@@ -106,9 +107,19 @@ Do not use local absolute paths such as:
 because these paths only work on the original author's computer.
 
 
-## Software requirements
+## Software Requirements
 
-The notebooks require Python 3 and the following packages:
+The notebooks were developed and tested using Python 3.
+
+The required Python packages are listed in `requirements.txt`.
+
+Install all dependencies with:
+
+```bash
+pip install -r requirements.txt
+```
+
+The repository currently requires the following packages:
 
 ```text
 pandas
@@ -119,21 +130,19 @@ openpyxl
 jupyter
 ```
 
-A `requirements.txt` file can be generated with:
+After installing the dependencies, start Jupyter Notebook or JupyterLab from the repository root directory:
 
 ```bash
-pip freeze > requirements.txt
+jupyter notebook
 ```
 
-Alternatively, a Conda environment can be created and exported with:
+or
 
 ```bash
-conda create -n cbe_benchmark python=3.10
-conda activate cbe_benchmark
-pip install pandas numpy matplotlib scikit-learn openpyxl jupyter
-conda env export > environment.yml
+jupyter lab
 ```
 
+Then open the notebooks in the `notebooks/` directory and run all cells to reproduce the figures presented in the manuscript.
 
 ## Contact
 
