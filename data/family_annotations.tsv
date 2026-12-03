@@ -1,0 +1,54 @@
+header	family_annotation	functional_group	annotation_note
+9ggp_A	Serpin	Enzymes and inhibitors	Alpha-1-antitrypsin
+9bjg_A	Apicomplexan AMA1	Microbial surface and invasion proteins	Apical membrane antigen 1
+9jcy_A	Coronavirus spike	Viral surface and capsid proteins	HKU1 S1
+9cds_C	Borrelia OspA	Microbial surface and invasion proteins	Outer surface protein A
+9jd1_D	Trypsin-like serine protease	Enzymes and inhibitors	TMPRSS2 catalytic chain
+9r2e_P	Immunoglobulin heavy constant region	Immune and cell-surface proteins	IgA1
+9lra_K	Killer-cell immunoglobulin-like receptor	Immune and cell-surface proteins	KIR2DL2
+9ghi_A	Arenavirus envelope glycoprotein	Viral surface and capsid proteins	Machupo glycoprotein
+8zu9_E	Poxvirus OPG095	Viral surface and capsid proteins	Entry-fusion-associated protein
+9oaq_C	HIV-1 gp120-derived immunogen	Engineered immunogens and scaffolds	Engineered outer domain; CSV source human
+8rwb_P	MHC class I-like ligand	Immune and cell-surface proteins	ULBP6
+8uzp_M	Designed stem mimetic (family unresolved)	Engineered immunogens and scaffolds	Stem mimetic; CSV source mouse
+9c24_D	Borrelia OspC	Microbial surface and invasion proteins	Outer surface protein C
+9bqw_A	Borrelia DbpA	Microbial surface and invasion proteins	Decorin-binding protein A
+9awe_A	ASF1 histone chaperone	Other cellular and extracellular proteins	ASF1
+9npi_A	Lipocalin	Other cellular and extracellular proteins	Can f 1 allergen
+9bdi_B	Engineered GT10.2 (family unresolved)	Engineered immunogens and scaffolds	Glycan knockout; CSV source mouse
+9pzi_G	Enterotoxin B chain (family unresolved)	Toxins and channels	Heat-labile enterotoxin B annotation
+9f90_H	Designed RSV F epitope scaffold	Engineered immunogens and scaffolds	Multiepitope scaffold
+9fik_A	Neurotrophin	Other cellular and extracellular proteins	Neurotrophin-3
+9h4r_A	Zona pellucida glycoprotein	Other cellular and extracellular proteins	ZP2
+9dl0_G	PIKK kinase	Enzymes and inhibitors	mTOR
+8r4n_N	Three-finger toxin	Toxins and channels	Short neurotoxin 1
+8s72_N	Three-finger toxin	Toxins and channels	Synthetic short neurotoxin 1
+9dx6_A	Apicomplexan AMA1	Microbial surface and invasion proteins	Apical merozoite protein 1
+9b2w_A	Paramyxovirus HN glycoprotein	Viral surface and capsid proteins	Hemagglutinin-neuraminidase
+8sgn_G	Herpesvirus gp350	Viral surface and capsid proteins	EBV envelope glycoprotein
+8i5l_A	Norovirus capsid	Viral surface and capsid proteins	Capsid protein
+8c7m_B	Class I cytokine receptor	Immune and cell-surface proteins	IL12RB1
+8yj7_B	ABC transporter substrate-binding protein	Microbial surface and invasion proteins	MtsA
+8vvk_B	Nairovirus GP38	Viral surface and capsid proteins	CCHFV GP38
+8vc7_C	Butyrophilin	Immune and cell-surface proteins	BTN2A1
+9cn2_A	Astrovirus capsid spike	Viral surface and capsid proteins	Astrovirus 2 spike
+8v2e_C	Designed 10E8 epitope scaffold	Engineered immunogens and scaffolds	Scaffold B055
+8urf_A	C-type lectin receptor	Immune and cell-surface proteins	ASGR2
+8zd5_G	Cu/Zn superoxide dismutase	Enzymes and inhibitors	SOD
+8q3j_A	IL-1 cytokine family	Immune and cell-surface proteins	IL-38
+9dh2_R	C-type lectin-like receptor	Immune and cell-surface proteins	NKG2D
+8gkl_E	Mucin	Other cellular and extracellular proteins	MUC16
+8sj4_A	Seed storage protein (family unresolved)	Other cellular and extracellular proteins	Conglutin; exact subtype not established
+8rz0_A	Plasmodium RH5-derived immunogen	Engineered immunogens and scaffolds	RH5-34EM; CSV source synthetic
+8ee0_A	Type I polyketide synthase	Enzymes and inhibitors	6-deoxyerythronolide B synthase
+8ahn_A	Hantavirus envelope glycoprotein	Viral surface and capsid proteins	Sin Nombre virus
+8e1g_A	Coronavirus spike	Viral surface and capsid proteins	SARS-CoV-2 S1
+7tzh_D	LAG3 immunoglobulin-superfamily receptor	Immune and cell-surface proteins	LAG3
+7o9s_A	Hantavirus envelope glycoprotein	Viral surface and capsid proteins	Hantaan virus
+7o52_U	Siglec immunoglobulin-superfamily receptor	Immune and cell-surface proteins	CD22
+7seg_C	Fc gamma receptor	Immune and cell-surface proteins	FCGR3A
+7m2h_C	Potassium channel	Toxins and channels	KcsA
+7lr4_C	HAP2/GCS1 fusogen	Microbial surface and invasion proteins	Hapless 2
+6vy4_B	Henipavirus attachment glycoprotein	Viral surface and capsid proteins	Hendra receptor-binding protein
+7dc8_C	Class I cytokine receptor	Immune and cell-surface proteins	IL6R
+5xwd_A	EGFR receptor tyrosine kinase	Immune and cell-surface proteins	EGFR
