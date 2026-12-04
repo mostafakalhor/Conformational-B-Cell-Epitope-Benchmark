@@ -4,7 +4,7 @@ This repository contains the processed data tables and Jupyter notebooks require
 
 **Benchmarking Antibody-Agnostic Conformational B-Cell Epitope Prediction Methods**
 
-Mostafa Kalhor, Markus Keller, Martin H. Groschup, Johannes Geibel, Claudia Klein, Kay Grünewald, Victor Greiff, and Balal Sadeghi
+Mostafa Kalhor, Markus Keller, Martin H. Groschup, Kay Grünewald, Victor Greiff, and Balal Sadeghi
 
 ## Overview
 
